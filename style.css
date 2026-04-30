@@ -1,0 +1,484 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap');
+
+                
+
+
+
+html{
+    scroll-behavior: smooth;
+
+}
+
+body{
+    font-family: "Noto Sans KR", sans-serif;
+    overflow-x: hidden;
+    word-break: keep-all;
+}
+
+body,h1, h2, h3, h4 p{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+h1{
+    font-family: "Black Han Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    font-size: 52px;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+h2{
+    font-size: 100px;
+    letter-spacing: -4px;
+    line-height: 1.3;
+    font-weight: 900;
+}
+
+h3, h4{
+    line-height:1.7;
+    font-weight: 600;
+    font-size: 20px;
+    display: inline;
+}
+
+p{
+    line-height:1.7;
+    font-weight: 400;
+    font-size: 20px;
+    display: inline;
+}
+
+.wrap{
+    position: relative;
+    margin: auto;
+    width: 1600px;
+
+}
+
+
+
+
+
+
+.img-center{
+    display: flex;
+    justify-content: center;
+}
+
+.texttopspace{
+    padding-top: 22px;
+}
+
+/* ----------------------------------------------------------------------------------------------- */
+
+.navbar{
+    position: absolute;
+    align-items: center;
+    background-color: #e7e7e0;
+    height: 100px;
+    width: 100%;
+    top: 20px;
+}
+
+.navlist{
+    justify-content: center;
+    display: flex;
+    list-style: none;
+    gap: 192px;
+}
+
+
+.navlist a {
+    color: #1a0089;
+    text-decoration: none;
+    text-decoration-line: none;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #131936;
+}
+
+
+.intro{
+    position: relative;
+    background-color: #e7e7e0;
+    color:#1a0089;
+    height: 1000px;
+    
+}
+
+.tittlebox{
+    width: 100%;
+    padding-top: 150px;
+    
+}
+
+.tittle{
+    text-align: center;
+    font-size: 250px;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -4px;
+    
+
+}
+
+.introimg1{
+    position: absolute;
+    top: 400px;
+    width: 300px;
+    height: auto;
+    left: 50%;                 /* 1. 왼쪽 끝을 부모의 50% 지점에 배치 */
+    transform: translateX(-50%); /* 2. 자기 자신의 너비 절반만큼 왼쪽으로 이동 */
+}
+
+
+.introhand1{
+    position: absolute;
+    top: 350px;
+    right: -50px;
+}
+
+.introhand2{
+    position: absolute;
+    top: 350px;
+    left: -50px;
+}
+
+
+
+.pt1{
+    position: relative;
+    background: #e7e7e0;
+    color: #131936;
+    height: 900px;
+
+
+}
+
+
+.pt1textbox{
+    position: relative;
+    bottom: -200px;
+    width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 70px;
+    text-align: center;
+
+    
+}
+
+.wave-svg{
+    position: absolute;
+    justify-content: center; /* 가로 중앙 */
+    align-items: center;     /* 세로 중앙 */
+    bottom: -250px;
+    display: block; /* 주변 요소와의 간격 간섭 방지 */
+
+    z-index: 100;
+  
+}
+
+
+
+.pt2{
+    position: relative;
+    background: #131936;
+    color: rgb(218,217,135);
+    padding-top: 250px;
+    height: 1200px;
+    overflow: hidden;
+}
+
+.pt2 p{
+    color: rgb(218,217,135, 0.6)
+}
+
+
+.pt2-bkimg{
+    position: absolute;
+    left: -415px;
+    top: -320px;
+    transform: rotate(5deg);
+    z-index: 5;
+}
+
+
+.pt2textbox{
+    width: 550px;
+    padding-top: 150px;
+    margin-right: 150px;
+    margin-left: auto;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.pt3{
+    position: relative;
+    background:#131936;
+    height: 1500px;
+    color: rgb(218,217,135);
+
+}
+
+.pt3 p{
+    color: rgb(218,217,135, 0.6)
+}
+
+
+.pt3textbox{
+    position: absolute;
+    width: 460px;
+    top: 50px;
+    margin-left: 150px;
+    margin-right: auto;
+}
+
+.pt3textbox2{
+    position: absolute;
+    top: 870px;
+    right: 150px;
+}
+
+
+.pt3textbox2 h1{
+    font-size: 110px;
+}
+
+
+
+.pt3-bkimg{
+    position: absolute;
+    width: 1500px;
+    top: -1000px;
+    right: -250px;
+    transform: rotate(7deg); 
+    z-index: 10;
+    
+}
+
+.pt3-bkimg2{
+    position: absolute;
+    top: 400px;
+    left: -100px;
+    z-index: 4;
+
+    width: 1500px;
+    height: auto;
+
+}
+
+
+
+
+
+
+
+
+
+.wavecontainer{
+    display: flex;
+    justify-content: center; /* 가로 중앙 */
+    align-items: center;     /* 세로 중앙 */
+    min-height: 100px;
+}
+
+.wave{
+    position: absolute;
+    bottom: -75px;
+    
+    
+}
+
+
+
+
+.pt4{
+    position: relative;
+    background: rgb(218,217,135);
+    color: #00492f;
+    height: 3000px;
+}
+
+.pt4 p{
+    color: #00492fB3;
+}
+
+
+
+.pt4textbox1{
+    width: 560px;
+    margin: auto;
+    text-align: center;
+    padding-top: 400px;
+}
+
+.pt4textbox2{
+    width: 650px;
+    padding-top: 780px;
+}
+
+.pt4textbox3{
+    width: 650px;
+    padding-top: 800px;
+    margin-left: auto; 
+    margin-right: 0
+}
+
+.pt4textbox4{
+    position: absolute;
+    top: 2000px;
+    right: 0px;
+}
+
+.pt4textbox4 h1{
+    font-size: 150px;
+}
+
+.pt4tittle{
+    padding-bottom: 150px;
+}
+
+
+.pt4-bkimg2{
+    position: absolute;
+    top: 0px;
+    right: 350px;
+}
+
+.pt4-bkimg3{
+    position: absolute;
+    top: 0px;
+    left: 350px;
+}
+
+.pt4-bkimg5{
+    position: absolute;
+    top: 1750px;
+    right: 0px;
+}
+
+
+
+
+
+
+
+
+.pt5{
+    position: relative;
+    background: #1c1c1b;
+    color: #e7e7e0;
+    padding-top: 200px;
+    height: 2000px;
+}
+
+
+.pt5textbox1{
+    width: 650px;
+    padding-top: 600px;
+    margin-left: 150px;
+    margin-right: auto;
+}
+
+.pt5textbox2{
+    width: 650px;
+    padding-top: 600px;
+    margin-left: auto;
+    margin-right: 150px;
+}
+
+.pt6{
+    position: relative;
+    background-color: rgb(244,195,215);
+    color: #1a0089;
+    height: 1200px;
+}
+
+
+.pt7{
+    position: relative;
+    background: #1c1c1b;
+    color: #e7e7e0;
+    height: 1000px;
+
+}
+
+
+
+
+footer {
+    position: relative;
+    background: #1c1c1b;
+    height: 400px ;
+    display: flex;
+}
+
+.footerbar{
+    width: 1600px;
+    height: 300px;
+    margin: auto;
+    display: flex;
+    list-style: none;
+    
+}
+
+.footertittle{
+    font-size: 40px;
+    color:#e7e7e0;
+    padding-right: 100px;
+}
+
+.footerbar a{
+    text-decoration-line: none;
+    font-size: 20px;
+    font-weight: 100;
+    color:#8b8b8b;
+}
+
+.footerbar-item{
+    cursor: pointer;
+    
+}
+
+.footerbar-item a:hover{
+    color: #e7e7e0;
+}
+
+
+
+
+
+
+
+
